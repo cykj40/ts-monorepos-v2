@@ -31,7 +31,7 @@
 		"svelte-check": "^4.1.6",
 		"tailwindcss": "^4.1.8",
 		"vite": "^6.3.5",
-		"vitest": "^3.2.3"
+		"vitest": "^4.1.0"
 	},
 	"dependencies": {
 		"@seeds/models": "workspace:*"
